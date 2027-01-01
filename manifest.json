@@ -1,0 +1,10 @@
+{
+  "id": "freqtrade-backtest",
+  "name": "Freqtrade Backtest Tables",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Render raw Freqtrade backtest output as clean, styled tables and automatically wrap pasted output in a backtest code block.",
+  "author": "J3lackai",
+  "authorUrl": "https://github.com/J3lackai",
+  "isDesktopOnly": false
+}

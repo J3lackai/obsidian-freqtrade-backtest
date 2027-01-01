@@ -1,0 +1,14 @@
+{
+  "name": "obsidian-freqtrade-backtest",
+  "version": "1.0.0",
+  "description": "Obsidian plugin that renders raw Freqtrade backtest output as clean, styled tables.",
+  "main": "main.js",
+  "scripts": {
+    "build": "node esbuild.config.mjs production"
+  },
+  "author": "J3lackai",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
